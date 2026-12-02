@@ -174,9 +174,9 @@ setup(
         'websockets~=16.1.1;python_version=="3.10"',
         'websockets>=17.4;python_version>="3.11"',
         'filelock==4.1.0;python_version=="3.10"',
-        'filelock>=4.3.1;python_version>="3.11"',
+        'filelock>=4.3.2;python_version>="3.11"',
         'fasteners>=0.20',
-        'mycdp>=1.4.0',
+        'mycdp>=1.4.2',
         'pynose>=1.5.5',
         'typing-extensions>=4.16.0',
         'sbvirtualdisplay>=1.4.0',
@@ -309,7 +309,7 @@ setup(
         # pip install -e .[uv]
         # (For the MCP integration and more.)
         "uv": [
-            "uv>=0.13.9"
+            "uv>=0.13.10"
         ],
     },
     packages=[
