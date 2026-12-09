@@ -59,14 +59,14 @@ sbase install [DRIVER] [OPTIONS]
 sbase get chromedriver
 sbase get geckodriver
 sbase get edgedriver
-sbase get chromedriver 156
-sbase get chromedriver 156.0.8078.80
+sbase get chromedriver 159
+sbase get chromedriver 159.0.8154.59
 sbase get chromedriver stable
 sbase get chromedriver beta
 sbase get chromedriver -p
 sbase get chromium
 sbase get chromium --revision=1639046
-sbase get cft 156
+sbase get cft 159
 sbase get chs
 ```
 
@@ -439,6 +439,7 @@ sbase codegen new_test.py --url=wikipedia.org
 --edge  (Use Edge browser instead of Chrome.)
 --gui / --headed  (Use headed mode on Linux.)
 --uc / --undetected  (Use undetectable mode.)
+--cdp  (Undetectable, and outputs as sb_cdp.)
 --ee  (Use SHIFT + ESC to end the recording.)
 --overwrite  (Overwrite file when it exists.)
 --behave  (Also output Behave/Gherkin files.)
@@ -461,6 +462,8 @@ sbase recorder [OPTIONS]
 
 ```zsh
 --uc / --undetected  (Use undetectable mode.)
+--cdp  (Undetectable, and outputs as sb_cdp.)
+--ee  (Use SHIFT + ESC to end the recording.)
 --behave  (Also output Behave/Gherkin files.)
 ```
 

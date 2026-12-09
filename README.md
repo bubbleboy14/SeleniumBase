@@ -7,22 +7,20 @@
 <meta property="og:keywords" content="Python, pytest, selenium, webdriver, testing, automation, seleniumbase, framework, dashboard, recorder, reports, screenshots">
 <meta property="og:image" content="https://seleniumbase.github.io/cdn/img/nice_logo_8t.png" />
 
-<h3 align="center">
-    <a href="https://github.com/seleniumbase/SeleniumBase">
-    <img alt="SeleniumBase" src="https://seleniumbase.github.io/cdn/img/sb_banner_blue_5b.png" width="820">
-    </a>
-</h3>
-
+<h1 align="center">SeleniumBase</h1>
+<h4 align="center">APIs for browser automation, testing, and bypassing bot-detection.</h4>
 <p align="center">
-<a href="https://pypi.python.org/pypi/seleniumbase" target="_blank" rel="noopener"><img src="https://img.shields.io/pypi/v/seleniumbase.svg?style=flat-square&color=3399EE" alt="PyPI version" height="20" /></a> <a href="https://github.com/seleniumbase/SeleniumBase/actions" target="_blank" rel="noopener"><img src="https://img.shields.io/github/actions/workflow/status/seleniumbase/SeleniumBase/python-package.yml?branch=master&style=flat-square&label=CI" alt="CI_status" height="20" /></a> <a href="https://seleniumbase.io" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/docs-seleniumbase.io-11BBAA.svg?style=flat-square" alt="SeleniumBase Docs" height="20" /></a> <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/LICENSE" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/license-MIT-33A6C6.svg?style=flat-square" title="SeleniumBase" height="20" /></a> <a href="https://pepy.tech/projects/seleniumbase?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=daily&viewType=line&versions=*" target="_blank" rel="noopener"><img src="https://static.pepy.tech/badge/seleniumbase" alt="SeleniumBase PyPI downloads" height="20" /></a> <a href="https://www.youtube.com/playlist?list=PLp9uKicxkBc5UIlGi2BuE3aWC7JyXpD3m" target="_blank" rel="noopener"><img src="https://badgen.net/badge/YouTube/playlist/AA55BB?icon=youtube" alt="YouTube" height="20" /></a>
+<a href="https://trendshift.io/repositories/12493?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-12493" target="_blank" rel="noopener"><img src="https://trendshift.io/api/badge/repositories/12493" alt="seleniumbase%2SeleniumBase | Trendshift" width="250" height="55"/></a><br />
+<a href="https://pepy.tech/projects/seleniumbase?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=daily&viewType=line&versions=*"> <img src="https://static.pepy.tech/badge/seleniumbase" alt="Total Downloads"></a> <!-- Downloads per Month --> <a href="https://pepy.tech/projects/seleniumbase?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=daily&viewType=line&versions=*"> <img src="https://static.pepy.tech/badge/seleniumbase/month" alt="Downloads per Month"></a> <!-- Downloads per Week --> <a href="https://pepy.tech/projects/seleniumbase?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=daily&viewType=line&versions=*"> <img src="https://static.pepy.tech/badge/seleniumbase/week" alt="Downloads per Week"></a><br />
+<a href="https://pypi.python.org/pypi/seleniumbase" target="_blank" rel="noopener"><img src="https://img.shields.io/pypi/v/seleniumbase.svg?style=flat-square&color=3399EE" alt="PyPI version" height="20" /></a> <a href="https://github.com/seleniumbase/SeleniumBase/actions" target="_blank" rel="noopener"><img src="https://img.shields.io/github/actions/workflow/status/seleniumbase/SeleniumBase/python-package.yml?branch=master&style=flat-square&label=CI" alt="CI_status" height="20" /></a> <a href="https://seleniumbase.io" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/docs-seleniumbase.io-11BBAA.svg?style=flat-square" alt="SeleniumBase Docs" height="20" /></a> <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/LICENSE" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/license-MIT-33A6C6.svg?style=flat-square" title="SeleniumBase" height="20" /></a> <a href="https://www.youtube.com/playlist?list=PLp9uKicxkBc5UIlGi2BuE3aWC7JyXpD3m" target="_blank" rel="noopener"><img src="https://badgen.net/badge/YouTube/playlist/BB55BB?icon=youtube" alt="YouTube" height="20" /></a>
 </p>
 
 <p align="center">
-<a href="#python_installation">🚀 Start</a> |
+<a href="#python_installation">🚀 Installing</a> |
 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/help_docs/features_list.md">🏰 Features</a> |
 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/help_docs/customizing_test_runs.md">🎛️ Options</a> |
 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/ReadMe.md">📚 Examples</a> |
-<a href="https://github.com/seleniumbase/SeleniumBase/blob/master/seleniumbase/console_scripts/ReadMe.md">💻 Scripts</a> |
+<a href="https://github.com/seleniumbase/SeleniumBase/blob/master/seleniumbase/console_scripts/ReadMe.md">💻 CLI</a> |
 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/help_docs/locale_codes.md">🗾 Locales</a>
 <br />
 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/help_docs/method_summary.md">📗 API</a> |
@@ -54,24 +52,18 @@
 
 --------
 
-<ul>
-<li>
 🐙 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/cdp_mode/ReadMe.md"><b>CDP Mode</b></a> <b>bypasses bot-detection with Chromium-based browsers.</b>
 <ul>
 <li>(Examples: <a href="https://github.com/seleniumbase/SeleniumBase/tree/master/examples/cdp_mode">./examples/cdp_mode/</a>)</li>
 </ul>
-</li>
-<li>
 🎭 <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/cdp_mode/playwright/ReadMe.md"><b>Stealthy Playwright Mode</b></a> <b>extends CDP Mode's stealth to Playwright.</b>
 <ul>
 <li>(Examples: <a href="https://github.com/seleniumbase/SeleniumBase/tree/master/examples/cdp_mode/playwright">./examples/cdp_mode/playwright</a>)</li>
 </ul>
-</li>
-</ul>
 
 📚 <b>SeleniumBase also has <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/help_docs/syntax_formats.md">regular modes for E2E testing</a>.</b>
 
-* 🧪 [**Over 200 end-to-end testing examples included**](https://github.com/seleniumbase/SeleniumBase/tree/master/examples).<br />(Many of those run with **`pytest`** instead of **`python`**)
+* 🧪 [**Over 200 end-to-end testing examples included**](https://github.com/seleniumbase/SeleniumBase/tree/master/examples).<br />(Many of those run with **[pytest](https://docs.pytest.org/en/stable/)** instead of **`python`**)
 
 --------
 
@@ -94,7 +86,7 @@ sb.quit()
 ```
 
 <p align="left">
-<img src="https://seleniumbase.github.io/other/pmc_captcha_4.png" width="572" style="max-width: 100% !important; height: auto !important;" alt="Cloudflare Turnstile bypassed successfully" />
+<img src="https://seleniumbase.github.io/other/pmc_captcha_5.png" width="460" style="max-width: 100% !important; height: auto !important;" alt="Cloudflare Turnstile bypassed successfully" />
 </p>
 
 --------
@@ -240,7 +232,7 @@ class CoffeeCartTest(BaseCase):
 pytest test_coffee_cart.py --demo
 ```
 
-<p align="left"><a href="https://seleniumbase.io/coffee/" target="_blank" rel="noopener"><img src="https://seleniumbase.github.io/cdn/gif/coffee_cart.gif" width="500" style="max-width: 100% !important; height: auto !important;" alt="SeleniumBase Coffee Cart Test" /></a></p>
+<p align="left"><a href="https://seleniumbase.io/coffee/" target="_blank" rel="noopener"><img src="https://seleniumbase.github.io/cdn/gif/coffee_cart_2.gif" width="500" style="max-width: 100% !important; height: auto !important;" alt="SeleniumBase Coffee Cart Test" /></a></p>
 
 > <p>(<code translate="no">--demo</code> mode slows down tests and highlights actions)</p>
 
@@ -262,13 +254,13 @@ pytest test_demo_site.py
 
 📚 For more scripts, see the <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/ReadMe.md">SeleniumBase/examples/</a> folder.
 
-<p align="left"><a href="https://github.com/seleniumbase/SeleniumBase/tree/master/examples" target="_blank" rel="noopener"><img src="https://seleniumbase.github.io/cdn/gif/google_search_2.gif" alt="SeleniumBase Google Search" title="SeleniumBase Google Search" width="480" /></a></p>
+<p align="left"><a href="https://github.com/seleniumbase/SeleniumBase/tree/master/examples" target="_blank" rel="noopener"><img src="https://seleniumbase.github.io/cdn/gif/google_search.gif" alt="SeleniumBase Google Search" title="SeleniumBase Google Search" width="450" /></a></p>
 
 --------
 
 <h3 align="left"><img src="https://seleniumbase.io/img/logo6.png" title="SeleniumBase" width="24" /> SeleniumBase Chromium architecture and modes:</h3>
 
-<img src="https://seleniumbase.github.io/other/sb_stealth.png" width="600" style="max-width: 100% !important; height: auto !important;" alt="Stealthy architecture flowchart" />
+<img src="https://seleniumbase.github.io/other/sb_stealth.png" width="620" style="max-width: 100% !important; height: auto !important;" alt="Stealthy architecture flowchart" />
 
 > (*Note that "Regular Mode" also supports Safari/WebKit and Firefox/Gecko.*)
 
@@ -277,7 +269,7 @@ pytest test_demo_site.py
 <p align="left"><a href="https://github.com/seleniumbase/SeleniumBase/"><img src="https://seleniumbase.github.io/cdn/img/super_logo_sb3.png" alt="SeleniumBase" title="SeleniumBase" width="256" /></a></p>
 
 <blockquote>
-<p dir="auto"><strong>Explore the README:</strong></p>
+<p dir="auto"><strong>Explore the README to start your testing journey:</strong></p>
 <ul dir="auto">
 <li><a href="#install_seleniumbase"   ><strong>Get Started / Installation</strong></a></li>
 <li><a href="#basic_example_and_usage"><strong>Basic Example / Usage</strong></a></li>
@@ -381,7 +373,7 @@ finally:
 --------
 
 <a id="python_installation"></a>
-<h2><img src="https://seleniumbase.github.io/cdn/img/python_logo.png" title="SeleniumBase" width="42" /> Set up Python & Git:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/python_logo.png" title="SeleniumBase" width="42" /> Install Python & Git:</h2>
 
 <a href="https://pypi.org/project/seleniumbase/" target="_blank" rel="noopener"><img src="https://img.shields.io/pypi/pyversions/seleniumbase.svg?color=22AAEE&logo=python&logoColor=FEDC54" title="Supported Python Versions" /></a>
 
@@ -390,7 +382,7 @@ finally:
 🔵 Using a <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/help_docs/virtualenv_instructions.md">Python virtual env</a> is recommended.
 
 <a id="install_seleniumbase"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Install SeleniumBase:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Install SeleniumBase:</h2>
 
 🔵 **How to install `seleniumbase` from [PyPI](https://pypi.org/project/seleniumbase/) using `pip`:**
 
@@ -460,8 +452,6 @@ pip install -e .
 ╰──────────────────────────────────────────────────╯
 ```
 
-<h3>🔵 Downloading webdrivers:</h3>
-
 ✅ SeleniumBase automatically downloads webdrivers as needed, such as `chromedriver`.
 
 <div></div>
@@ -469,10 +459,10 @@ pip install -e .
 <summary> ▶️ Here's sample output from a chromedriver download. (<b>click to expand</b>)</summary>
 
 ```zsh
-*** Getting chromedriver 154.0.8037.57 (Latest Stable)
+*** Getting chromedriver 159.0.8154.59 (Latest Stable)
 
 Downloading chromedriver-mac-arm64.zip from:
-https://storage.googleapis.com/chrome-for-testing-public/154.0.8037.57/mac-arm64/chromedriver-mac-arm64.zip ...
+https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chromedriver-mac-arm64.zip ...
 Download Complete!
 
 Extracting ['chromedriver'] from chromedriver-mac-arm64.zip ...
@@ -482,14 +472,14 @@ The file [chromedriver] was saved to:
 ~/github/SeleniumBase/seleniumbase/drivers/
 chromedriver
 
-[chromedriver 154.0.8037.57] is ready for use!
+[chromedriver 159.0.8154.59] is ready for use!
 ```
 
 </details>
 
 
 <a id="basic_example_and_usage"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Basic Example / Usage:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Basic Example / Usage:</h2>
 
 🔵 If you've cloned SeleniumBase, you can run tests from the [examples/](https://github.com/seleniumbase/SeleniumBase/tree/master/examples) folder.
 
@@ -540,7 +530,7 @@ class MyTestClass(BaseCase):
 
 
 <a id="common_methods"></a>
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Here are some common SeleniumBase methods:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Here are some common SeleniumBase methods:</h3>
 
 ```python
 self.goto(url)  # Navigate the browser window to the URL.
@@ -584,7 +574,7 @@ self.assert_no_js_errors()  # Verify there are no JS errors.
 
 
 <a id="fun_facts"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Fun Facts / Learn More:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Fun Facts / Learn More:</h2>
 
 <p>✅ SeleniumBase automatically handles common <a href="https://www.selenium.dev/documentation/webdriver/" target="_blank" rel="noopener">WebDriver</a> actions such as launching web browsers before tests, saving screenshots during failures, and closing web browsers after tests.</p>
 
@@ -652,7 +642,7 @@ pynose [FILE_NAME.py]:[CLASS_NAME].[METHOD_NAME]
 
 
 <a id="demo_mode_and_debugging"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Demo Mode / Debugging:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Demo Mode / Debugging:</h2>
 
 🔵 <b>Demo Mode</b> helps you see what a test is doing. If a test is moving too fast for your eyes, run it in <b>Demo Mode</b> to pause the browser briefly between actions, highlight page elements being acted on, and display assertions:
 
@@ -846,7 +836,7 @@ Here's the command-line option to add to tests: (See [examples/custom_settings.p
 Inside your tests, you can use `self.data` to access that.
 
 <a id="directory_configuration"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Directory Configuration:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Directory Configuration:</h2>
 
 🔵 When running tests with **`pytest`**, you'll want a copy of **[pytest.ini](https://github.com/seleniumbase/SeleniumBase/blob/master/pytest.ini)** in your root folders. When running tests with **`pynose`**, you'll want a copy of **[setup.cfg](https://github.com/seleniumbase/SeleniumBase/blob/master/setup.cfg)** in your root folders. These files specify default configuration details for tests. Test folders should also include a blank **[__init__.py](https://github.com/seleniumbase/SeleniumBase/blob/master/examples/offline_examples/__init__.py)** file to allow your test files to import other files from that folder.
 
@@ -911,7 +901,7 @@ ui_tests/
 
 --------
 
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Log files from failed tests:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Log files from failed tests:</h3>
 
 Let's try an example of a test that fails:
 
@@ -938,7 +928,7 @@ pytest test_fail.py
 --------
 
 <a id="seleniumbase_dashboard"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> SeleniumBase Dashboard:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> SeleniumBase Dashboard:</h2>
 
 🔵 The `--dashboard` option for pytest generates a SeleniumBase Dashboard located at `dashboard.html`, which updates automatically as tests run and produce results. Example:
 
@@ -967,7 +957,7 @@ pytest test_suite.py test_image_saving.py --dashboard --rs --headless
 --------
 
 <a id="creating_visual_reports"></a>
-<h2><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Generating Test Reports:</h2>
+<h2><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Generating Test Reports:</h2>
 
 <h3>🔵 <code>pytest</code> HTML Reports:</h3>
 
@@ -1043,7 +1033,7 @@ pytest test_suite.py --alluredir=allure_results
 
 --------
 
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Using a Proxy Server:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Using a Proxy Server:</h3>
 
 If you wish to use a proxy server for your browser tests (Chromium or Firefox), you can add `--proxy=IP_ADDRESS:PORT` as an argument on the command line.
 
@@ -1072,7 +1062,7 @@ pytest proxy_test.py --proxy=proxy1
 ```
 
 
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Changing the User-Agent:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Changing the User-Agent:</h3>
 
 🔵 If you wish to change the User-Agent for your browser tests (Chromium and Firefox only), you can add `--agent="USER AGENT STRING"` as an argument on the command-line.
 
@@ -1081,12 +1071,12 @@ pytest user_agent_test.py --agent="Mozilla/5.0 (Nintendo 3DS; U; ; en) Version/1
 ```
 
 
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Handling Pop-Up Alerts:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Handling Pop-Up Alerts:</h3>
 
 🔵 <code translate="no">self.accept_alert()</code> automatically waits for and accepts alert pop-ups. <code translate="no">self.dismiss_alert()</code> automatically waits for and dismisses alert pop-ups. On occasion, some methods like <code translate="no">self.click(SELECTOR)</code> might dismiss a pop-up on its own because they call JavaScript to make sure that the <code translate="no">readyState</code> of the page is <code translate="no">complete</code> before advancing. If you're trying to accept a pop-up that got dismissed this way, use this workaround: Call <code translate="no">self.find_element(SELECTOR).click()</code> instead, (which will let the pop-up remain on the screen), and then use <code translate="no">self.accept_alert()</code> to accept the pop-up (<a href="https://github.com/seleniumbase/SeleniumBase/issues/600#issuecomment-647270426">more on that here</a>). If pop-ups are intermittent, wrap code in a try/except block.
 
 
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Building Guided Tours for Websites:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Building Guided Tours for Websites:</h3>
 
 🔵 Learn about <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/tour_examples/ReadMe.md">SeleniumBase Interactive Walkthroughs</a> (in the `examples/tour_examples/` folder). It's great for prototyping a website onboarding experience.
 
@@ -1096,7 +1086,7 @@ pytest user_agent_test.py --agent="Mozilla/5.0 (Nintendo 3DS; U; ; en) Version/1
 --------
 
 <div></div>
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Production Environments & Integrations:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Production Environments & Integrations:</h3>
 
 <div></div>
 <details>
@@ -1119,7 +1109,7 @@ pytest [YOUR_TEST_FILE.py] --with-db-reporting --with-s3-logging
 
 
 <a id="detailed_method_specifications"></a>
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Detailed Method Specifications and Examples:</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Detailed Method Specifications and Examples:</h3>
 
 🔵 **Navigating to a web page: (and related commands)**
 
@@ -1460,11 +1450,11 @@ pytest --reruns=1 --reruns-delay=1
 
 > "Catch bugs in QA before deploying code to Production!"
 
-<p align="left"><a href="https://seleniumbase.io/error_page" target="_blank" rel="noopener"><img src="https://seleniumbase.github.io/cdn/gif/error_page.gif" alt="Catch bugs in QA before deploying code to Production!" title="Catch bugs in QA before deploying code to Production!" /></a></p>
+<p align="left"><a href="https://seleniumbase.io/error_page" target="_blank" rel="noopener"><img src="https://seleniumbase.github.io/cdn/gif/error_page_2.gif" alt="Catch bugs in QA before deploying code to Production!" title="Catch bugs in QA before deploying code to Production!" /></a></p>
 
 --------
 
-<h3><img src="https://seleniumbase.github.io/img/logo7.png" title="SeleniumBase" width="32" height="32" /> Wrap-Up</h3>
+<h3><img src="https://seleniumbase.github.io/cdn/img/logo9.png" title="SeleniumBase" width="32" height="32" /> Wrap-Up</h3>
 
 <p>
 <div><b>If you see something, say something!</b></div>
