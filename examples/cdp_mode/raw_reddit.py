@@ -1,11 +1,11 @@
 """Reddit Search / Bypasses reCAPTCHA."""
 from seleniumbase import SB
 
-with SB(uc=True, test=True, use_chromium=True, guest=True) as sb:
+with SB(uc=True, test=True, use_chromium=True, epb=True) as sb:
     search = "Reddit Scraping"
     sb.activate_cdp_mode()
     sb.goto("https://www.reddit.com/r/webscraping/")
-    sb.solve_captcha()  # Might not be needed
+    sb.solve_captcha()
     sb.click("faceplate-search-input")
     sb.press_keys("html", search + "\n")
     sb.sleep(2.5)

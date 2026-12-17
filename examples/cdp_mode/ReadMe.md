@@ -15,8 +15,8 @@
 ### 🎞️ <b translate="no">CDP Mode</b> on YouTube:
 
 
-<!-- YouTube View --><a href="https://www.youtube.com/watch?v=R9HNsnbYh8o" target="_blank" rel="noopener"><img src="https://github.com/user-attachments/assets/9d04fa89-44b0-4077-96d1-5b84f5a2e5fe" title="SeleniumBase on YouTube" width="420" /></a>
-<p>(<b><a href="https://www.youtube.com/watch?v=R9HNsnbYh8o" target="_blank" rel="noopener">Watch "Undetectable Automation: 5th Edition" on YouTube! ▶️</a></b>)</p>
+<!-- YouTube View --><a href="https://www.youtube.com/watch?v=R9HNsnbYh8o" target="_blank" rel="noopener"><img src="https://github.com/user-attachments/assets/9d04fa89-44b0-4077-96d1-5b84f5a2e5fe" title="SeleniumBase on YouTube" width="400" /></a>
+<p>(<b><a href="https://www.youtube.com/watch?v=R9HNsnbYh8o" target="_blank" rel="noopener">"Undetectable Automation: 5th Edition" on YouTube ▶️</a></b>)</p>
 
 ----
 
@@ -125,16 +125,21 @@ That disconnects WebDriver from Chrome (which prevents detection), and gives you
 ```python
 from seleniumbase import SB
 
-with SB(uc=True, test=True, guest=True) as sb:
+with SB(uc=True, test=True, incognito=True) as sb:
     sb.activate_cdp_mode()
-    sb.goto("www.planetminecraft.com/account/sign_in")
-    sb.solve_captcha()
-    # "LOG IN" is enabled when the CAPTCHA is bypassed
-    sb.wait_for_element_absent("input[disabled]")
-    sb.sleep(2)
+    sb.goto("https://www.planetminecraft.com/account")
+    sb.assert_element('input[name="login"]')
+    sb.assert_text("Sign in to Planet Minecraft")
+    sb.type('input[name="email"]', "test@example.com")
+    sb.type('input[name="password"]', "Fake_Password")
+    sb.click("input#autologin")  # Unchecks checkbox
+    if sb.is_element_visible("input[disabled]"):
+        sb.solve_captcha()  # Enables input button
+    sb.assert_element_absent("input[disabled]")
+    sb.sleep(1.5)
 ```
 
-<img src="https://seleniumbase.github.io/other/pmc_captcha_2.png" width="570" style="max-width: 100% !important; height: auto !important;" alt="Cloudflare Turnstile bypassed successfully" />
+<img src="https://seleniumbase.github.io/other/pmc_captcha_5.png" width="410" style="max-width: 100% !important; height: auto !important;" alt="Cloudflare Turnstile bypassed successfully" />
 
 To use a WebDriver-only method from UC Mode when WebDriver is disconnected, call:
 
@@ -182,41 +187,35 @@ from seleniumbase import sb_cdp
 
 sb = sb_cdp.Chrome(locale="en-US,en", guest=True)
 sb.goto("https://www.walmart.com/")
-sb.sleep(3)
-continue_button = 'button:contains("Continue shopping")'
-if sb.is_element_visible(continue_button):
-    sb.gui_click_element(continue_button)
-    sb.sleep(0.6)
+sb.sleep(1)
 sb.click('input[aria-label="Search"]')
-sb.sleep(1.4)
+sb.sleep(1)
 search = "Settlers of Catan Board Game"
 required_text = "Catan"
 sb.press_keys('input[aria-label="Search"]', search + "\n")
 sb.sleep(3.8)
 sb.remove_elements('[data-testid="skyline-ad"]')
 sb.remove_elements('[data-testid="sba-container"]')
+sb.click_if_visible('[data-automation-id="sb-btn-close-mark"]')
 print('*** Walmart Search for "%s":' % search)
 print('    (Results must contain "%s".)' % required_text)
-unique_item_text = []
-sb.click_if_visible('[data-automation-id="sb-btn-close-mark"]')
-items = sb.find_elements('[data-item-id]')
+soup = sb.get_beautiful_soup()
+items = soup.select('[data-item-id]')
+num = 0
 for item in items:
-    if required_text.lower() in item.text.lower():
-        description = item.query_selector(
-            '[data-automation-id="product-title"]'
-        )
-        if description and description.text not in unique_item_text:
-            unique_item_text.append(description.text)
-            print("* " + description.text)
-            price = item.query_selector(
-                '[data-testid="unified-global-product-price"]'
-            )
-            if price and price.text.strip():
-                price_text = price.text.strip()
-                price_text = price_text.split("current price ")[-1]
-                print("  (" + price_text + ")")
-            item.scroll_into_view()
-sb.quit()
+    title_element = item.select_one('[data-automation-id="product-title"]')
+    price_element = item.select_one('[data-testid*="product-price"]')
+    if title_element and price_element:
+        title = title_element.get_text()
+        price = price_element.get_text()
+        if required_text.lower() in title.lower():
+            num += 1
+            title = " ".join(title.split()).strip()
+            price = price.strip().split("current price ")[-1]
+            print(f"* <====== {num} ======>")
+            print(" " + title)
+            print(" " + price)
+print(f"*** {num} total items found!")
 ```
 
 </details>
